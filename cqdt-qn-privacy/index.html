@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CQDT QN — Privacy Policy</title>
+<meta name="description" content="How the internal CQDT QN tool handles data: portal documents are copied only into the owner's own Google Drive.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VexAI">
+<meta property="og:title" content="CQDT QN — Privacy Policy">
+<meta property="og:description" content="How the internal CQDT QN tool handles data: portal documents are copied only into the owner's own Google Drive.">
+<meta property="og:image" content="https://vexai.pyktools.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon48.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/icon48.png" alt="" width="32" height="32">VexAI</a>
+  <nav class="nav"><a href="/">Home</a><a href="/pricing/">Pricing</a><a href="/privacy/" class="hide-sm">Privacy</a><a href="/terms/" class="hide-sm">Terms</a></nav>
+</div></header>
+<main>
+<!-- Chính sách quyền riêng tư của ứng dụng OAuth "CQDT QN" (xem ghi chú ở pages/cqdt-qn.html). -->
+<article class="legal"><div class="wrap narrow">
+<h1>CQDT QN — Privacy Policy</h1>
+<p class="meta">Last updated: 28 November 2026</p>
+
+<h2 id="s1">1. What the tool is</h2>
+<p>CQDT QN is a private, internal tool used by a school office in Quảng Ninh, Vietnam. It is not offered to the public and has
+no other users. It copies incoming official documents from the Quảng Ninh e-government portal (<code>congchuc.quangninh.gov.vn</code>)
+into the account owner's own Google Drive and Google Sheets.</p>
+
+<h2 id="s2">2. Data the tool handles</h2>
+<ul>
+  <li><strong>Portal documents</strong>: document number, issuing agency, dates, summary and attached files of documents sent to the office
+  through the portal, read with the office's own portal account.</li>
+  <li><strong>Documents received through Zalo</strong>: some documents reach the office through the Zalo messaging app instead of the portal.
+  The account owner forwards them to Gmail by emailing them to themselves. The tool reads <strong>only those emails</strong> (sent from the
+  account to itself, with attachments, after the date the feature was turned on), copies their attachments and builds a tracking row
+  from the email date, subject and the first page of the attached file.</li>
+  <li><strong>Google account access</strong>: an OAuth token with two scopes:
+    <ul>
+      <li><code>drive.file</code>: the tool can see and change only the files and folders it created itself; it cannot read any other
+      file in Google Drive.</li>
+      <li><code>gmail.readonly</code>: read-only access used solely to find and download the self-sent emails described above. The tool
+      never sends, changes, labels or deletes email, and does not read, store or process any other message.</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="s3">3. Where the data goes</h2>
+<p>Documents and attachments, from the portal and from those self-sent emails, are written only to the Google Drive and Google Sheets of the account that authorized the tool. The tool
+runs on a server controlled by the account owner. A local copy of its working state (which documents were already copied) is kept
+on that server. No data is sent to Pyktools, to advertisers or to any other third party, and no data is sold.</p>
+
+<h2 id="s4">4. Use of Google user data</h2>
+<p>CQDT QN's use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use
+requirements. Google data is used only to create and update the tool's own folders, files and tracking spreadsheets, and is not used
+for any other purpose, including advertising or training AI models. Gmail data is not shared with anyone and is not kept outside the
+owner's own Google Drive, except the message IDs the tool keeps on its server to avoid adding the same email twice.</p>
+
+<h2 id="s5">5. Retention and deletion</h2>
+<p>Files stay in the owner's Google Drive until the owner deletes them. Access can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; after that the tool can no longer access Google Drive or Gmail.</p>
+
+<h2 id="s6">6. Contact</h2>
+<p>Questions about this policy: support@pyktools.com</p>
+</div></article>
+
+</main>
+<footer class="site-foot"><div class="wrap">
+  <nav class="foot-features">
+    <a href="/manga-translator/">Manga translator</a><a href="/web-page-translator/">Web page translator</a><a href="/youtube-video-summary/">YouTube video summary</a><a href="/dich-truyen-tranh/" hreflang="vi">Dịch truyện tranh</a><a href="https://pyktools.com/">PykTools – free PDF tools</a>
+  </nav>
+  <span>© 2026 Pyktools</span>
+  <nav>
+    <a href="/pricing/">Pricing</a><a href="/terms/">Terms of Service</a><a href="/refund/">Refund Policy</a>
+    <a href="/privacy/">Privacy Policy</a><a href="/acceptable-use/">Acceptable Use</a><a href="mailto:support@pyktools.com">support@pyktools.com</a>
+  </nav>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CQDT QN — internal document sync tool</title>
+<meta name="description" content="CQDT QN copies incoming documents from the Quảng Ninh e-government portal into the owner's own Google Drive and Google Sheets.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VexAI">
+<meta property="og:title" content="CQDT QN — internal document sync tool">
+<meta property="og:description" content="CQDT QN copies incoming documents from the Quảng Ninh e-government portal into the owner's own Google Drive and Google Sheets.">
+<meta property="og:image" content="https://vexai.pyktools.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon48.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/icon48.png" alt="" width="32" height="32">VexAI</a>
+  <nav class="nav"><a href="/">Home</a><a href="/pricing/">Pricing</a><a href="/privacy/" class="hide-sm">Privacy</a><a href="/terms/" class="hide-sm">Terms</a></nav>
+</div></header>
+<main>
+<!-- Trang chủ của ứng dụng OAuth "CQDT QN" (Google bắt buộc link trang chủ + chính sách quyền riêng tư
+     trên tên miền đã khai báo khi đưa ứng dụng lên "In production"). Không liên quan VexAI. -->
+<article class="legal"><div class="wrap narrow">
+<h1>CQDT QN</h1>
+<p class="meta">Internal tool · not offered to the public</p>
+
+<p><strong>CQDT QN</strong> is a small private tool used by a school office in Quảng Ninh, Vietnam. Every few minutes it reads the
+list of incoming documents ("Văn bản đến qua mạng") from the official Quảng Ninh e-government portal
+(<code>congchuc.quangninh.gov.vn</code>) using the office's own portal account, then:</p>
+<ul>
+  <li>saves each document's attachments into the account owner's <strong>own Google Drive</strong>, in folders by year / month / day / document number;</li>
+  <li>adds a row for each new document at the top of a yearly <strong>Google Sheets</strong> tracker in the same Drive, so the head of the office can assign and follow up the work.</li>
+</ul>
+
+<p>Documents that arrive through the Zalo messaging app are forwarded by the owner to their own Gmail (sent to themselves). The tool
+picks up those self-sent emails and adds them to the same tracker.</p>
+
+<h2>Google access</h2>
+<p>The tool asks for two permissions: <code>drive.file</code>, so it can see and change <strong>only the files and folders it created itself</strong>,
+and <code>gmail.readonly</code>, used only to read the emails the owner sends to themselves with document attachments. It never sends,
+changes or deletes email.</p>
+
+<h2>More information</h2>
+<p><a href="/cqdt-qn-privacy/">Privacy policy</a> · Contact: support@pyktools.com</p>
+
+<p lang="vi"><em>Tiếng Việt:</em> CQDT QN là công cụ nội bộ của một trường học tại Quảng Ninh, tự động lấy văn bản đến qua mạng từ cổng
+Chính quyền điện tử Quảng Ninh và các văn bản nhận qua Zalo (chủ tài khoản tự gửi sang Gmail của mình), lưu file đính kèm vào Google
+Drive của chính chủ tài khoản và ghi danh sách vào Google Sheets để theo dõi. Công cụ chỉ có quyền với các file do nó tự tạo và chỉ
+đọc (không gửi, không sửa, không xoá) các email tự gửi đó.</p>
+</div></article>
+
+</main>
+<footer class="site-foot"><div class="wrap">
+  <nav class="foot-features">
+    <a href="/manga-translator/">Manga translator</a><a href="/web-page-translator/">Web page translator</a><a href="/youtube-video-summary/">YouTube video summary</a><a href="/dich-truyen-tranh/" hreflang="vi">Dịch truyện tranh</a><a href="https://pyktools.com/">PykTools – free PDF tools</a>
+  </nav>
+  <span>© 2026 Pyktools</span>
+  <nav>
+    <a href="/pricing/">Pricing</a><a href="/terms/">Terms of Service</a><a href="/refund/">Refund Policy</a>
+    <a href="/privacy/">Privacy Policy</a><a href="/acceptable-use/">Acceptable Use</a><a href="mailto:support@pyktools.com">support@pyktools.com</a>
+  </nav>
+</div></footer>
+</body>
+</html>
